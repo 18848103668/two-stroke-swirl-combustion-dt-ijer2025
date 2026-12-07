@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If this research overview or phenomenological model formulation is relevant to your work, please cite the official journal article below."
+title: "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins (Research Overview)"
+type: dataset
+authors:
+  - family-names: "Shao"
+    given-names: "Weiyang"
+    orcid: "https://orcid.org/0009-0004-2660-0124"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Liu"
+    given-names: "Long"
+    orcid: "https://orcid.org/0000-0001-7634-0763"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Xia"
+    given-names: "Qian"
+    affiliation: "China Shipbuilding Power Engineering Institute Co., Ltd."
+  - family-names: "Li"
+    given-names: "Yuchao"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Liu"
+    given-names: "Dai"
+    orcid: "https://orcid.org/0000-0001-9306-940X"
+    affiliation: "Harbin Engineering University"
+preferred-citation:
+  type: article
+  title: "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins"
+  authors:
+    - family-names: "Shao"
+      given-names: "Weiyang"
+      orcid: "https://orcid.org/0009-0004-2660-0124"
+    - family-names: "Liu"
+      given-names: "Long"
+      orcid: "https://orcid.org/0000-0001-7634-0763"
+    - family-names: "Xia"
+      given-names: "Qian"
+    - family-names: "Li"
+      given-names: "Yuchao"
+    - family-names: "Liu"
+      given-names: "Dai"
+      orcid: "https://orcid.org/0000-0001-9306-940X"
+  journal: "International Journal of Engine Research"
+  volume: 27
+  issue: 3
+  start: 323
+  end: 336
+  year: 2025
+  month: 10
+  doi: "10.1177/14680874251364576"
+  url: "https://doi.org/10.1177/14680874251364576"
