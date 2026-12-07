@@ -5,7 +5,8 @@
 
 **Authors:** Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu\*  
 **Journal:** *International Journal of Engine Research*, Vol. 27, Issue 3, pp. 323-336, 2025  
-**DOI:** https://doi.org/10.1177/14680874251364576
+**DOI:** https://doi.org/10.1177/14680874251364576  
+**Green Open Access Accepted Manuscript (Zenodo):** https://zenodo.org/records/24920876
 
 ![Swirl Spray Combustion Overview](assets/swirl_spray_overview.svg)
 
