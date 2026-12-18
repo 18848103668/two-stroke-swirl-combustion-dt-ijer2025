@@ -1,14 +1,16 @@
 # Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins
 
 [![DOI](https://img.shields.io/badge/DOI-10.1177%2F14680874251364576-blue)](https://doi.org/10.1177/14680874251364576)
-[![Journal](https://img.shields.io/badge/Int.%20J.%20Engine%20Res.-Vol.%2027(3)%20323--336%20(2025)-0072B2)](https://doi.org/10.1177/14680874251364576)
+[![Journal](https://img.shields.io/badge/Int.%20J.%20Engine%20Res.-Vol.%2027(3)%20323--336%20(2026)-0072B2)](https://doi.org/10.1177/14680874251364576)
 
 **Authors:** Weiyang Shao, Long Liu, Qian Xia, Yuchao Li, Dai Liu\*  
-**Journal:** *International Journal of Engine Research*, Vol. 27, Issue 3, pp. 323-336, 2025  
+**Journal:** *International Journal of Engine Research*, Vol. 27, Issue 3, pp. 323-336, March 2026. First published online 18 October 2025.  
 **DOI:** https://doi.org/10.1177/14680874251364576  
 **Green Open Access Accepted Manuscript (Zenodo):** https://zenodo.org/records/24920876
 
 ![Swirl Spray Combustion Overview](assets/swirl_spray_overview.svg)
+
+[Weiyang Shao’s publications](https://weiyang-shao.github.io/) · [Study details](https://weiyang-shao.github.io/papers/swirl.html) · [中文解读](https://weiyang-shao.github.io/papers/swirl.zh.html)
 
 ## Overview
 
@@ -26,21 +28,21 @@ Spray penetration, non-evaporating and evaporating swirl-deflected spray contour
 
 ## Related Publications
 
-1. W. Shao, L. Liu, Q. Xia, Y. Li, D. Liu\*, "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins," *International Journal of Engine Research*, vol. 27, no. 3, pp. 323-336, 2025. https://doi.org/10.1177/14680874251364576
+1. W. Shao, L. Liu, Q. Xia, Y. Li, D. Liu\*, "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins," *International Journal of Engine Research*, vol. 27, no. 3, pp. 323-336, 2026. https://doi.org/10.1177/14680874251364576
 2. L. Liu, W. Shao, Y. Yan, D. Liu\*, J. Zhang, "Intelligent self-adaption of marine engine degradation based on a digital-twin model," *Energy Conversion and Management*, vol. 341, p. 119995, 2025. https://doi.org/10.1016/j.enconman.2025.119995
 3. W. Shao, L. Liu, X. Qu, G. Shen, Y. Meng, D. Liu\*, "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems," *Energy Conversion and Management*, vol. 363, p. 121589, 2026. https://doi.org/10.1016/j.enconman.2026.121589
 
 ## Citation
 
 ```bibtex
-@article{Shao2025SwirlPhenomenological,
+@article{Shao2026Swirl,
   title   = {Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins},
   author  = {Shao, Weiyang and Liu, Long and Xia, Qian and Li, Yuchao and Liu, Dai},
   journal = {International Journal of Engine Research},
   volume  = {27},
   number  = {3},
   pages   = {323--336},
-  year    = {2025},
+  year    = {2026},
   doi     = {10.1177/14680874251364576}
 }
 ```
